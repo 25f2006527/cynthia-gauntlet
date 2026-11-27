@@ -1,0 +1,56 @@
+[
+  {
+    "species": "slaking",
+    "moves": [
+      "ice-punch",
+      "earthquake",
+      "gunk-shot",
+      "thunder-punch"
+    ]
+  },
+  {
+    "species": "garchomp",
+    "moves": [
+      "earthquake",
+      "dragon-claw",
+      "aqua-tail",
+      "fire-blast"
+    ]
+  },
+  {
+    "species": "weavile",
+    "moves": [
+      "ice-punch",
+      "night-slash",
+      "x-scissor",
+      "strength"
+    ]
+  },
+  {
+    "species": "doduo",
+    "moves": [
+      "brave-bird",
+      "aerial-ace",
+      "quick-attack",
+      "steel-wing"
+    ]
+  },
+  {
+    "species": "starly",
+    "moves": [
+      "brave-bird",
+      "double-edge",
+      "quick-attack",
+      "aerial-ace"
+    ]
+  },
+  {
+    "species": "feebas",
+    "moves": [
+      "surf",
+      "ice-beam",
+      "secret-power",
+      "dragon-breath"
+    ]
+  }
+]
